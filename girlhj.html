@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>简约插画预览</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      background: #ffffff;
+      min-height: 100vh;
+      /* 图片靠底部居中，和原图排版一致 */
+      display: flex;
+      justify-content: center;
+      align-items: flex-end;
+      padding-bottom: 30px;
+    }
+    img {
+      width: 85%;
+      max-width: 650px;
+      /* 防止图片变形 */
+      object-fit: contain;
+    }
+  </style>
+</head>
+<body>
+  <img src="https://i.pinimg.com/1200x/d5/a5/01/d5a5019bdb87a829d9974185b1ef79f6.jpg" alt="女生黑胶红酒插画">
+</body>
+</html>
